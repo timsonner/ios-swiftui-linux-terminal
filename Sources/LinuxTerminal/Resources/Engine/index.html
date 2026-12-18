@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Linux Terminal</title>
+<link rel="stylesheet" href="./xterm/xterm.css">
+<style>
+html, body, #terminal {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #000000;
+  overflow: hidden;
+}
+#terminal {
+  height: 100%;
+}
+</style>
+</head>
+<body>
+<div id="terminal" role="region" aria-label="Linux terminal"></div>
+<script type="module" src="./boot.js"></script>
+</body>
+</html>
